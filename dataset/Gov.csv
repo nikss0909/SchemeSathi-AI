@@ -1,0 +1,61 @@
+Scheme_Name,Category,Age_Min,Age_Max,Income_Limit,Gender,Occupation,State,Caste,Benefits
+PM Kisan,Agriculture,18,100,10000000,All,Farmer,All,All,Financial Support
+NSP Scholarship,Education,18,30,800000,All,Student,All,All,Scholarship
+PM Mudra Loan,Business,18,60,10000000,All,Entrepreneur,All,All,Business Loan
+Skill India,Skill Development,18,35,10000000,All,Student,All,All,Skill Training
+Sukanya Samriddhi,Savings,0,10,10000000,Female,Any,All,All,Savings Scheme
+PM Awas Yojana,Housing,18,100,600000,All,Any,All,All,Housing Assistance
+Ayushman Bharat,Health,0,100,500000,All,Any,All,All,Health Insurance
+Stand Up India,Business,18,60,10000000,All,Entrepreneur,All,SC/ST,Business Loan
+Kisan Credit Card,Agriculture,18,75,10000000,All,Farmer,All,All,Agriculture Loan
+Post Matric Scholarship,Education,16,30,250000,All,Student,All,SC/ST,Scholarship
+National Apprenticeship,Employment,18,30,10000000,All,Student,All,All,Apprenticeship Stipend
+PMEGP,Business,18,60,10000000,All,Entrepreneur,All,All,Business Subsidy
+Atal Pension Yojana,Pension,18,40,10000000,All,Worker,All,All,Pension
+Jan Dhan Yojana,Banking,10,100,10000000,All,Any,All,All,Bank Account Facility
+Balika Samriddhi,Women Welfare,0,18,10000000,Female,Student,All,All,Financial Support
+National Means Scholarship,Education,13,18,350000,All,Student,All,All,Scholarship
+PM Vishwakarma,Skill Development,18,60,10000000,All,Artisan,All,All,Tool Kit Support
+Shram Yogi Mandhan,Pension,18,40,15000,All,Worker,All,All,Pension
+Matrutva Vandana Yojana,Women Welfare,19,45,10000000,Female,Any,All,All,Maternity Benefit
+Free Coaching Scheme,Education,18,35,800000,All,Student,All,SC/ST,Coaching Support
+Ujjwala Yojana,Energy,18,100,300000,Female,Any,All,All,Free LPG Connection
+Beti Bachao Beti Padhao,Women Welfare,0,25,10000000,Female,Student,All,All,Education Support
+PM Fasal Bima Yojana,Agriculture,18,100,10000000,All,Farmer,All,All,Crop Insurance
+National Livelihood Mission,Employment,18,60,300000,All,Worker,All,All,Employment Support
+Startup India,Business,18,45,10000000,All,Entrepreneur,All,All,Startup Support
+Digital India Internship,Education,18,28,10000000,All,Student,All,All,Internship Opportunity
+National Fellowship Scheme,Education,21,35,600000,All,Student,All,SC/ST,Fellowship
+PM Street Vendor Scheme,Business,18,65,10000000,All,Vendor,All,All,Working Capital Loan
+Deen Dayal Upadhyaya Grameen Kaushalya Yojana,Skill Development,18,35,300000,All,Student,All,All,Skill Training
+Mahatma Gandhi National Rural Employment Guarantee Scheme,Employment,18,100,10000000,All,Worker,All,All,Wage Employment
+National Scholarship Portal Merit Scheme,Education,17,30,800000,All,Student,All,All,Merit Scholarship
+AICTE Pragati Scholarship,Education,17,25,800000,Female,Student,All,All,Scholarship
+AICTE Saksham Scholarship,Education,17,25,800000,All,Student,All,All,Financial Assistance
+PM Research Fellowship,Education,21,35,10000000,All,Student,All,All,Research Fellowship
+National Talent Search Scholarship,Education,13,18,10000000,All,Student,All,All,Scholarship
+Solar Rooftop Subsidy Scheme,Energy,18,100,10000000,All,Any,All,All,Solar Subsidy
+PM Surya Ghar Yojana,Energy,18,100,10000000,All,Any,All,All,Free Electricity Benefit
+Jal Jeevan Mission,Infrastructure,18,100,10000000,All,Any,All,All,Drinking Water Access
+Swachh Bharat Mission,Sanitation,18,100,300000,All,Any,All,All,Sanitation Support
+PM Gram Sadak Yojana,Infrastructure,18,100,10000000,All,Rural Resident,All,All,Rural Road Connectivity
+Dairy Entrepreneurship Development Scheme,Agriculture,18,60,1000000,All,Farmer,All,All,Dairy Subsidy
+Blue Revolution Scheme,Fisheries,18,60,10000000,All,Fisherman,All,All,Fisheries Support
+National Beekeeping Scheme,Agriculture,18,60,10000000,All,Farmer,All,All,Beekeeping Assistance
+Soil Health Card Scheme,Agriculture,18,100,10000000,All,Farmer,All,All,Soil Health Report
+Paramparagat Krishi Vikas Yojana,Agriculture,18,100,10000000,All,Farmer,All,All,Organic Farming Support
+National Horticulture Mission,Agriculture,18,100,10000000,All,Farmer,All,All,Horticulture Assistance
+PM Matsya Sampada Yojana,Fisheries,18,65,10000000,All,Fisherman,All,All,Fisheries Development Support
+PM Formalisation of Micro Food Processing Enterprises,Business,18,60,10000000,All,Entrepreneur,All,All,Food Processing Subsidy
+Credit Guarantee Fund Scheme,Business,18,60,10000000,All,Entrepreneur,All,All,Credit Guarantee
+National SC Finance Development Scheme,Business,18,55,300000,All,Entrepreneur,All,SC,Loan Assistance
+National ST Finance Development Scheme,Business,18,55,300000,All,Entrepreneur,All,ST,Loan Assistance
+OBC Pre-Matric Scholarship,Education,10,18,250000,All,Student,All,OBC,Scholarship
+OBC Post-Matric Scholarship,Education,16,30,250000,All,Student,All,OBC,Scholarship
+Eklavya Scholarship,Education,16,30,300000,All,Student,All,ST,Scholarship
+National Overseas Scholarship,Education,21,35,800000,All,Student,All,SC/ST,Overseas Education Funding
+Working Women Hostel Scheme,Women Welfare,18,60,500000,Female,Worker,All,All,Hostel Facility
+STEP Scheme for Women,Women Welfare,18,45,500000,Female,Worker,All,All,Skill Development
+Mahila Shakti Kendra,Women Welfare,18,60,10000000,Female,Any,All,All,Women Empowerment
+One Stop Centre Scheme,Women Welfare,18,60,10000000,Female,Any,All,All,Support Services
+National Creche Scheme,Women Welfare,18,45,500000,Female,Worker,All,All,Child Care Support
